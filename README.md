@@ -27,7 +27,7 @@ StuffSycle is a working marketplace where university students can list, discover
 | **Status** | Shipped and publicly deployed as a bachelor project. Guests can browse the catalog; catalog content, messaging and reviews run on demo data. |
 | **Role** | Product Designer + Full-Stack Developer |
 | **Scope** | Research, product definition, UX/UI, architecture, implementation, backend integration and deployment |
-| **Context** | Bachelor project, European Humanities University, Vilnius, 2026 — graded with the highest mark |
+| **Context** | Bachelor project, European Humanities University, Vilnius, Sep 2025 – Jun 2026 — graded with the highest mark |
 | **Product** | [Open the live application](https://stuff-sycle-web-4.vercel.app/catalog) |
 | **Research** | 30+ participants · [Read the 43-page bachelor project](docs/StuffSycle-bachelor-project.pdf) |
 
@@ -159,7 +159,7 @@ Discovery, selling, messaging, account, support and administration have explicit
 
 ### Managed infrastructure was a deliberate trade-off
 
-Supabase reduced infrastructure overhead while retaining real relational modeling, media storage, session management and live communication. Within an academic delivery window, a custom API server would have increased operational surface without improving the core exchange.
+Supabase reduced infrastructure overhead while retaining real relational modeling, media storage and session management. Within an academic delivery window, a custom API server would have increased operational surface without improving the core exchange.
 
 [Read the full product and UX case](docs/product-and-ux.md)
 
